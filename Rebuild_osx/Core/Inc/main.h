@@ -57,6 +57,14 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define RS485_1_RX_TX_CONTROL_Pin GPIO_PIN_6
+#define RS485_1_RX_TX_CONTROL_GPIO_Port GPIOE
+#define RELAY_CONTROL2_Pin GPIO_PIN_4
+#define RELAY_CONTROL2_GPIO_Port GPIOC
+#define RELAY_CONTROL_Pin GPIO_PIN_12
+#define RELAY_CONTROL_GPIO_Port GPIOE
+#define RS485_2_RX_TX_CONTROL_Pin GPIO_PIN_15
+#define RS485_2_RX_TX_CONTROL_GPIO_Port GPIOE
 
 /* USER CODE BEGIN Private defines */
 

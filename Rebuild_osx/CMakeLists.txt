@@ -36,7 +36,9 @@ enable_language(C ASM)
 
 # Create an executable object type
 add_executable(${CMAKE_PROJECT_NAME}
-        User/main.cpp)
+        User/main.cpp
+        User/Application/Tension_meter/Tension.cpp
+        User/Application/Tension_meter/Tension.hpp)
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
