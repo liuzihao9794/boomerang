@@ -54,6 +54,8 @@ void Error_Handler(void);
 
 /* USER CODE BEGIN EFP */
   void SystemClock_Config(void);
+  void MX_FREERTOS_Init(void);
+  void Tension_Meter(void const * argument);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
