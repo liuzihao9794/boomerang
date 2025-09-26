@@ -56,11 +56,16 @@ void Error_Handler(void);
   void SystemClock_Config(void);
   void MX_FREERTOS_Init(void);
   void Tension_Meter(void const * argument);
+  void Feed_Up(void const * argument);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define SPEAKER_MUSIC1_Pin GPIO_PIN_5
+#define SPEAKER_MUSIC1_GPIO_Port GPIOE
 #define RS485_1_RX_TX_CONTROL_Pin GPIO_PIN_6
 #define RS485_1_RX_TX_CONTROL_GPIO_Port GPIOE
+#define SPEAKER_MUSIC2_Pin GPIO_PIN_3
+#define SPEAKER_MUSIC2_GPIO_Port GPIOC
 #define RELAY_CONTROL2_Pin GPIO_PIN_4
 #define RELAY_CONTROL2_GPIO_Port GPIOC
 #define RELAY_CONTROL_Pin GPIO_PIN_12

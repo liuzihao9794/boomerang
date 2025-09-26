@@ -49,6 +49,7 @@
 /* USER CODE END Variables */
 osThreadId defaultTaskHandle;
 osThreadId Tension_meterHandle;
+osThreadId ServoHandle;
 
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN FunctionPrototypes */
@@ -57,6 +58,7 @@ osThreadId Tension_meterHandle;
 
 void StartDefaultTask(void const * argument);
 void Tension_Meter(void const * argument);
+void Feed_Up(void const * argument);
 
 void MX_FREERTOS_Init(void); /* (MISRA C 2004 rule 8.1) */
 
@@ -111,6 +113,10 @@ void MX_FREERTOS_Init(void) {
   osThreadDef(Tension_meter, Tension_Meter, osPriorityIdle, 0, 512);
   Tension_meterHandle = osThreadCreate(osThread(Tension_meter), NULL);
 
+  /* definition and creation of Servo */
+  osThreadDef(Servo, Feed_Up, osPriorityNormal, 0, 512);
+  ServoHandle = osThreadCreate(osThread(Servo), NULL);
+
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */
   /* USER CODE END RTOS_THREADS */
@@ -151,6 +157,24 @@ __weak void Tension_Meter(void const * argument)
     osDelay(1);
   }
   /* USER CODE END Tension_Meter */
+}
+
+/* USER CODE BEGIN Header_Feed_Up */
+/**
+* @brief Function implementing the Servo thread.
+* @param argument: Not used
+* @retval None
+*/
+/* USER CODE END Header_Feed_Up */
+__weak void Feed_Up(void const * argument)
+{
+  /* USER CODE BEGIN Feed_Up */
+  /* Infinite loop */
+  for(;;)
+  {
+    osDelay(1);
+  }
+  /* USER CODE END Feed_Up */
 }
 
 /* Private application code --------------------------------------------------*/

@@ -39,7 +39,13 @@ add_executable(${CMAKE_PROJECT_NAME}
         User/main.cpp
         User/Application/Tension_meter/Tension.cpp
         User/Application/Tension_meter/Tension.hpp
-        User/Task_Queue/Tension_Meter/Tension_Meter.cpp)
+        User/Task_Queue/Tension_Meter/Tension_Meter.cpp
+        User/Application/Speaker/Speaker.cpp
+        User/Application/Speaker/Speaker.hpp
+        User/Application/Servo/Servo.cpp
+        User/Application/Servo/Servo.hpp
+        User/Task_Queue/Feedup_Dart/Feed_up_Dart.cpp
+        User/Task_Queue/Feedup_Dart/Feedup_Dart.hpp)
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
